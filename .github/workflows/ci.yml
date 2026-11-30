@@ -37,7 +37,7 @@ jobs:
       continue-on-error: true
 
     - name: Publish Test Audit & Enforced Coverage Summary
-      uses: actions/github-script@v7
+      uses: actions/github-script@v9
       with:
         script: |
           const fs = require('fs');
