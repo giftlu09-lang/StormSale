@@ -188,7 +188,7 @@ jobs:
 
     - name: Upload Failure Artifacts
       if: failure()
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: e2e-smoke-failure-artifacts-${{ matrix.browser }}
         path: |
